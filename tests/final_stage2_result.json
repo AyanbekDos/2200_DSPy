@@ -1,0 +1,81 @@
+{
+  "extraction_config": {
+    "StandardProductPage_WithCuttingData": {
+      "pages": [
+        62,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "prompt_for_flash": "Извлеки ВСЕ данные со страницы согласно JSON-шаблону. НЕ пропускай ни одной строки таблиц!",
+      "json_template": {
+        "page_number": 65,
+        "page_title": "Сменные режущие пластины",
+        "product_family_title": "Пластины для фрезерования уступов",
+        "product_designation_code": "APKT 1003..",
+        "product_description": "Пластины с 2 режущими кромками для обработки уступов под углом 90°",
+        "diagram_labels": [
+          "L",
+          "S",
+          "rε",
+          "d1"
+        ],
+        "inserts_table": {
+          "title": "Пластины",
+          "rows": [
+            {
+              "Обозначение": "<string>",
+              "L": "<number>",
+              "S": "<number>",
+              "rε": "<number>",
+              "d1": "<number>",
+              "Сплав": "<string>",
+              "Стружколом": "<string>"
+            }
+          ]
+        },
+        "cutting_data_table": {
+          "title": "Режимы резания",
+          "rows": [
+            {
+              "Сплав": "<string>",
+              "P": {
+                "Vc [м/мин]": "<string>",
+                "fn [мм/зуб]": "<string>"
+              },
+              "M": {
+                "Vc [м/мин]": "<string>",
+                "fn [мм/зуб]": "<string>"
+              },
+              "K": {
+                "Vc [м/мин]": "<string>",
+                "fn [мм/зуб]": "<string>"
+              },
+              "N": {
+                "Vc [м/мин]": "<string>",
+                "fn [мм/зуб]": "<string>"
+              },
+              "S": {
+                "Vc [м/мин]": "<string>",
+                "fn [мм/зуб]": "<string>"
+              },
+              "H": {
+                "Vc [м/мин]": "<string>",
+                "fn [мм/зуб]": "<string>"
+              }
+            }
+          ]
+        },
+        "notes": [
+          "Рекомендации по режимам резания смотри на стр. 384-411"
+        ]
+      }
+    }
+  }
+}

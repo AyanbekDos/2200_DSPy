@@ -1,0 +1,26 @@
+# Environments
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data & Results
+mock_data/
+pdfs/
+results/
+test_data/
+textract_ascii_output/
+temp/
+
+# Logs
+debug.log
+
+# IDE specific
+.idea/
+.vscode/
+.claude/
+
+# OS specific
+.DS_Store

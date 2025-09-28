@@ -1,0 +1,137 @@
+{
+  "page_title": "Solid End Milling - Coating Introduction",
+  "page_number": "B012",
+  "coating_information_table": [
+    {
+      "Coating Type": "UNICO",
+      "Color": "Purple",
+      "Coating": "PVD",
+      "Coating Elements": "TiAlN",
+      "Working Material": {
+        "P": "●",
+        "M": "○",
+        "K": "●",
+        "N": null,
+        "S": null,
+        "H": "○"
+      }
+    },
+    {
+      "Coating Type": "UNAX",
+      "Color": "Dark Purple",
+      "Coating": "PVD",
+      "Coating Elements": "TiAlN",
+      "Working Material": {
+        "P": "●",
+        "M": "●",
+        "K": "●",
+        "N": null,
+        "S": "○",
+        "H": "○"
+      }
+    },
+    {
+      "Coating Type": "TACO",
+      "Color": "Purple-Black",
+      "Coating": "PVD",
+      "Coating Elements": "AlTiN",
+      "Working Material": {
+        "P": "●",
+        "M": "●",
+        "K": "●",
+        "N": null,
+        "S": null,
+        "H": "○"
+      }
+    },
+    {
+      "Coating Type": "ANAX",
+      "Color": "Black",
+      "Coating": "PVD",
+      "Coating Elements": "AlTiCrN",
+      "Working Material": {
+        "P": "●",
+        "M": "●",
+        "K": "●",
+        "N": null,
+        "S": "●",
+        "H": "○"
+      }
+    },
+    {
+      "Coating Type": "SNAX",
+      "Color": "Gold",
+      "Coating": "PVD",
+      "Coating Elements": "AlTiSiN",
+      "Working Material": {
+        "P": "●",
+        "M": "●",
+        "K": "●",
+        "N": null,
+        "S": "●",
+        "H": "●"
+      }
+    },
+    {
+      "Coating Type": "PNAX",
+      "Color": "Light Yellow",
+      "Coating": "PVD",
+      "Coating Elements": "AlTiXN+ZrN",
+      "Working Material": {
+        "P": "○",
+        "M": "●",
+        "K": "○",
+        "N": null,
+        "S": "●",
+        "H": null
+      }
+    },
+    {
+      "Coating Type": "NACO",
+      "Color": "Blue",
+      "Coating": "PVD",
+      "Coating Elements": "Nano AlTiSiN",
+      "Working Material": {
+        "P": "●",
+        "M": "○",
+        "K": "●",
+        "N": null,
+        "S": "○",
+        "H": "●"
+      }
+    },
+    {
+      "Coating Type": "DIA",
+      "Color": "Black",
+      "Coating": "CVD",
+      "Coating Elements": "Diamond",
+      "Working Material": {
+        "P": null,
+        "M": null,
+        "K": null,
+        "N": "●",
+        "S": null,
+        "H": null
+      }
+    },
+    {
+      "Coating Type": "NDLC",
+      "Color": "Rainbow",
+      "Coating": "CVD",
+      "Coating Elements": "Diamond-like",
+      "Working Material": {
+        "P": null,
+        "M": null,
+        "K": null,
+        "N": "●",
+        "S": null,
+        "H": null
+      }
+    }
+  ],
+  "symbol_analysis": {
+    "●_count": 23,
+    "○_count": 9,
+    "None_count": 22
+  }
+}
